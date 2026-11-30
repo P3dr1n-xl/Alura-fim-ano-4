@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>O Mistério da Floresta Perdida</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>🌲 O Mistério da Floresta Perdida</h1>
+            <p>Uma aventura cheia de escolhas e descobertas!</p>
+        </header>
+
+        <!-- Introdução -->
+        <section id="inicio" class="etapa ativa">
+
+            <img src="imagens/floresta.jpg"
+                 alt="Floresta misteriosa com árvores altas">
+
+            <h2>O começo da aventura</h2>
+
+            <p>
+                Você encontrou um mapa antigo que indica a localização
+                de um tesouro escondido em uma floresta misteriosa.
+                Agora, precisa decidir como começar sua jornada.
+            </p>
+
+            <button data-proximo="escolha">
+                Começar aventura
+            </button>
+
+        </section>
+
+        <!-- Primeira escolha -->
+        <section id="escolha" class="etapa">
+
+            <h2>Qual caminho seguir?</h2>
+
+            <p>
+                Ao entrar na floresta, você encontra dois caminhos.
+                Um deles leva até um rio e o outro até uma caverna.
+            </p>
+
+            <button data-proximo="rio">
+                Seguir pelo rio
+            </button>
+
+            <button data-proximo="caverna">
+                Entrar na caverna
+            </button>
+
+        </section>
+
+        <!-- Caminho do rio -->
+        <section id="rio" class="etapa">
+
+            <img src="imagens/rio.jpg"
+                 alt="Rio passando por uma floresta">
+
+            <h2>O caminho do rio</h2>
+
+            <p>
+                Você encontra uma ponte antiga e percebe
+                uma pequena caixa escondida perto das pedras.
+            </p>
+
+            <button data-proximo="ponte">
+                Atravessar a ponte
+            </button>
+
+            <button data-proximo="final-rio">
+                Investigar a caixa
+            </button>
+
+        </section>
+
+        <!-- Caminho da caverna -->
+        <section id="caverna" class="etapa">
+
+            <img src="imagens/caverna.jpg"
+                 alt="Entrada escura de uma caverna">
+
+            <h2>A caverna misteriosa</h2>
+
+            <p>
+                Dentro da caverna, você encontra símbolos
+                desenhados nas paredes e uma passagem secreta.
+            </p>
+
+            <button data-proximo="passagem">
+                Entrar na passagem
+            </button>
+
+            <button data-proximo="final-caverna">
+                Voltar para a floresta
+            </button>
+
+        </section>
+
+        <!-- Ponte -->
+        <section id="ponte" class="etapa">
+
+            <h2>A ponte antiga</h2>
+
+            <p>
+                Você atravessa a ponte e encontra uma trilha
+                que leva diretamente ao tesouro.
+            </p>
+
+            <button data-proximo="tesouro">
+                Seguir a trilha
+            </button>
+
+        </section>
+
+        <!-- Passagem secreta -->
+        <section id="passagem" class="etapa">
+
+            <h2>A passagem secreta</h2>
+
+            <p>
+                A passagem leva a uma sala escondida.
+                No centro dela existe um baú misterioso.
+            </p>
+
+            <button data-proximo="tesouro">
+                Abrir o baú
+            </button>
+
+        </section>
+
+        <!-- Tesouro -->
+        <section id="tesouro" class="etapa">
+
+            <img src="imagens/tesouro.jpg"
+                 alt="Baú antigo cheio de moedas de ouro">
+
+            <h2>🏆 Você encontrou o tesouro!</h2>
+
+            <p>
+                Parabéns! Sua coragem e suas escolhas
+                permitiram encontrar o tesouro perdido.
+                Sua aventura foi um sucesso!
+            </p>
+
+            <button data-proximo="inicio">
+                Jogar novamente
+            </button>
+
+        </section>
+
+        <!-- Final alternativo do rio -->
+        <section id="final-rio" class="etapa">
+
+            <h2>Uma descoberta inesperada!</h2>
+
+            <p>
+                Dentro da caixa você encontra uma antiga chave.
+                Ela parece abrir um baú escondido na floresta.
+                Infelizmente, você não conseguiu encontrar o caminho
+                até ele desta vez.
+            </p>
+
+            <button data-proximo="inicio">
+                Tentar novamente
+            </button>
+
+        </section>
+
+        <!-- Final alternativo da caverna -->
+        <section id="final-caverna" class="etapa">
+
+            <h2>Fim da exploração!</h2>
+
+            <p>
+                Você decide voltar para a floresta antes
+                de explorar a passagem. A aventura termina,
+                mas ainda existem mistérios para descobrir.
+            </p>
+
+            <button data-proximo="inicio">
+                Tentar novamente
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
